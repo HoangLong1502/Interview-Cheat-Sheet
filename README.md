@@ -3,6 +3,8 @@
 > **From zero → offer.** Một vũ khí tổng lực cho vòng coding: Fresher · Intern · Junior · Senior.  
 > Mỗi thuật toán có **diagram**, **walkthrough từng bước**, **code**, **bẫy hay dính**, và **câu interviewer thích nghe**.
 
+**Ngôn ngữ / Languages:** **🇻🇳 Tiếng Việt** · [🇺🇸 English](./README.en.md)
+
 ```text
   ╔══════════════════════════════════════════════════════════╗
   ║   🎯 CLARIFY → BRUTE → OPTIMIZE → CODE → TEST → FLEX    ║
